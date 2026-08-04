@@ -1,10 +1,161 @@
-<!DOCTYPE html><html  data-capo=""><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CrbFMb8n.js">
-<link rel="prefetch" as="script" crossorigin href="/_nuxt/DRk6xwaK.js">
-<link rel="prefetch" as="script" crossorigin href="/_nuxt/gg0awGPL.js">
-<link rel="prefetch" as="script" crossorigin href="/_nuxt/b-v6dSag.js">
-<link rel="prefetch" as="script" crossorigin href="/_nuxt/Cjoc6uty.js">
-<meta property="og:type" content="website">
-<script type="module" src="/_nuxt/CrbFMb8n.js" crossorigin></script><meta name="robots" content="noindex, nofollow" /></head><body><div id="__nuxt"></div><div id="teleports"></div><script>window.__NUXT_SITE_CONFIG__={env:"production",name:"nuxt-app",url:"https:\u002F\u002Fanhz9x.github.io"}</script><script type="application/json" data-nuxt-data="nuxt-app" data-ssr="false" id="__NUXT_DATA__">[{"prerenderedAt":1,"serverRendered":2},1729135546659,false]</script>
-<script>window.__NUXT__={};window.__NUXT__.config={public:{"nuxt-seo":{canonicalQueryWhitelist:["page","sort","filter","search","q","category","tag"]}},app:{baseURL:"/",buildId:"b2eedca0-49b9-4079-a495-ce5b4a9a7d5c",buildAssetsDir:"/_nuxt/",cdnURL:""}}</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Tips & Tricks - Block Blast Solver</title>
+  <script src="/assets/js/tailwind-cdn.js"></script>
+  <script src="/assets/js/tailwind.config.js"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <style>
+    .tip-icon { width:2.5rem;height:2.5rem;border-radius:.75rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.25rem; }
+    .num-circle { width:2rem;height:2rem;border-radius:9999px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.75rem;flex-shrink:0; }
+    details summary{cursor:pointer;list-style:none}
+    details summary::-webkit-details-marker{display:none}
+    details[open] summary .chevron{transform:rotate(180deg)}
+    .game-cell{width:100%;aspect-ratio:1;border-radius:3px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08)}
+    .game-cell.f1{background:#ef4444;border-color:#dc2626}.game-cell.f2{background:#3b82f6;border-color:#2563eb}
+    .game-cell.f3{background:#a855f7;border-color:#9333ea}.game-cell.f4{background:#22c55e;border-color:#16a34a}
+  </style>
+</head>
+<body class="pb-16 selection:bg-red-500 selection:text-white">
+  <div class="fixed inset-0 z-[-1] overflow-hidden pointer-events-none">
+    <div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-red-900/20 rounded-full blur-[100px]"></div>
+    <div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-violet-900/20 rounded-full blur-[100px]"></div>
+  </div>
+
+  <header class="fixed top-0 left-0 right-0 z-40 bg-cyber-dark/80 backdrop-blur-md border-b border-white/5 px-4 py-2.5 flex justify-between items-center">
+    <a href="/index.html" class="flex items-center gap-2 text-slate-400 hover:text-white transition group py-2">
+      <svg class="w-5 h-5 group-hover:-translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+    </a>
+    <h1 class="text-base font-bold text-white tracking-wide absolute left-1/2 -translate-x-1/2">Tips & Tricks</h1>
+    <div class="w-[60px]"></div>
+  </header>
+
+  <main class="pt-16 px-4 pb-8 w-full max-w-[800px] mx-auto flex flex-col gap-6">
+
+    <!-- Hero -->
+    <section class="mt-4 animate-pop">
+      <div class="bg-gradient-to-br from-red-900/30 to-violet-900/20 rounded-2xl p-6 border border-white/10">
+        <div class="inline-block text-[11px] font-bold bg-red-500/20 text-red-400 px-3 py-1 rounded-full mb-3">🔥 Smart tricks for higher scores</div>
+        <h2 class="text-2xl font-bold text-white mb-2">Master <span class="text-red-500">Block Blast</span> with better moves.</h2>
+        <p class="text-sm text-slate-400 leading-relaxed mb-4">Block Blast looks simple, but high scores come from planning, space control, and knowing when to clear lines. Use these tips to avoid dead ends and keep your board open longer.</p>
+        <div class="flex gap-3">
+          <a href="#tips" class="text-xs font-bold bg-red-700 hover:bg-red-600 text-white px-4 py-2 rounded-xl transition">Read Tips</a>
+          <a href="#strategy" class="text-xs font-bold bg-white/10 hover:bg-white/20 text-slate-200 px-4 py-2 rounded-xl transition border border-white/10">View Strategy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Essential Tips -->
+    <section id="tips" class="animate-pop" style="animation-delay:.1s">
+      <div class="mb-4 border-b border-white/10 pb-2">
+        <h2 class="text-base font-bold text-white">Essential Block Blast Tips</h2>
+        <p class="text-xs text-slate-500 mt-1">Use these simple habits every game to survive longer and create more clears.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><div class="flex items-start gap-3"><div class="tip-icon bg-red-500/10 border border-red-500/20 text-red-400">🎯</div><div><h3 class="font-bold text-white text-sm mb-1">Keep the center flexible</h3><p class="text-xs text-slate-400 leading-relaxed">Do not fill the middle too early. A flexible center gives you more placement options for large shapes and long pieces.</p></div></div></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><div class="flex items-start gap-3"><div class="tip-icon bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">🧩</div><div><h3 class="font-bold text-white text-sm mb-1">Place big blocks first</h3><p class="text-xs text-slate-400 leading-relaxed">When you receive three pieces, test the largest or most awkward shape first. Small pieces are easier to fit later.</p></div></div></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><div class="flex items-start gap-3"><div class="tip-icon bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">📏</div><div><h3 class="font-bold text-white text-sm mb-1">Build near-complete lines</h3><p class="text-xs text-slate-400 leading-relaxed">Try to prepare rows and columns with only one or two missing cells. This creates quick clearing opportunities.</p></div></div></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><div class="flex items-start gap-3"><div class="tip-icon bg-rose-500/10 border border-rose-500/20 text-rose-400">🚫</div><div><h3 class="font-bold text-white text-sm mb-1">Avoid isolated holes</h3><p class="text-xs text-slate-400 leading-relaxed">Single empty cells trapped between blocks are dangerous. They are hard to fill and can ruin your board quickly.</p></div></div></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><div class="flex items-start gap-3"><div class="tip-icon bg-amber-500/10 border border-amber-500/20 text-amber-400">⚡</div><div><h3 class="font-bold text-white text-sm mb-1">Clear before you panic</h3><p class="text-xs text-slate-400 leading-relaxed">If the board is getting crowded, prioritize clearing one line instead of chasing a perfect combo.</p></div></div></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><div class="flex items-start gap-3"><div class="tip-icon bg-cyan-500/10 border border-cyan-500/20 text-cyan-400">👀</div><div><h3 class="font-bold text-white text-sm mb-1">Preview all three pieces</h3><p class="text-xs text-slate-400 leading-relaxed">Never place the first piece instantly. Check all three blocks and decide the safest order before making a move.</p></div></div></div>
+      </div>
+    </section>
+
+    <!-- Strategy -->
+    <section id="strategy" class="animate-pop" style="animation-delay:.2s">
+      <div class="mb-4 border-b border-white/10 pb-2">
+        <h2 class="text-base font-bold text-white">Smart Strategy for Higher Scores</h2>
+        <p class="text-xs text-slate-500 mt-1">Block Blast rewards patience. Keep future moves possible.</p>
+      </div>
+
+      <div class="bg-gradient-to-br from-amber-900/20 to-red-900/10 rounded-2xl p-5 border border-amber-500/10 mb-4">
+        <h3 class="font-bold text-amber-400 text-sm mb-2">⭐ Golden Rule</h3>
+        <p class="text-xs text-slate-300 leading-relaxed mb-3">Always ask yourself: "After this move, can I still place a large block?" If the answer is no, look for a safer placement.</p>
+        <ul class="space-y-1.5">
+          <li class="flex items-start gap-2 text-xs text-slate-400"><span class="text-emerald-400 mt-0.5">✓</span>Keep at least one 3×3 area open when possible.</li>
+          <li class="flex items-start gap-2 text-xs text-slate-400"><span class="text-emerald-400 mt-0.5">✓</span>Protect long horizontal and vertical spaces.</li>
+          <li class="flex items-start gap-2 text-xs text-slate-400"><span class="text-emerald-400 mt-0.5">✓</span>Do not chase combos if the board becomes messy.</li>
+          <li class="flex items-start gap-2 text-xs text-slate-400"><span class="text-emerald-400 mt-0.5">✓</span>Use corners for awkward L, T, and square shapes.</li>
+        </ul>
+      </div>
+
+      <div class="space-y-3">
+        <div class="bg-white/5 rounded-xl p-4 border border-white/5 flex items-start gap-3"><div class="num-circle bg-red-500/20 text-red-400 border border-red-500/20">1</div><div><h4 class="font-bold text-white text-sm mb-0.5">Scan rows and columns first</h4><p class="text-xs text-slate-400">Before placing anything, check which row or column is closest to clearing. Place blocks to finish or prepare those lines.</p></div></div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/5 flex items-start gap-3"><div class="num-circle bg-red-500/20 text-red-400 border border-red-500/20">2</div><div><h4 class="font-bold text-white text-sm mb-0.5">Use corners as storage</h4><p class="text-xs text-slate-400">Corners are good for bulky pieces because they reduce the chance of creating random holes in the center.</p></div></div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/5 flex items-start gap-3"><div class="num-circle bg-red-500/20 text-red-400 border border-red-500/20">3</div><div><h4 class="font-bold text-white text-sm mb-0.5">Save straight lanes</h4><p class="text-xs text-slate-400">Long 1×4 or 1×5 blocks need clean lanes. Keep at least one long row and one long column open whenever possible.</p></div></div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/5 flex items-start gap-3"><div class="num-circle bg-red-500/20 text-red-400 border border-red-500/20">4</div><div><h4 class="font-bold text-white text-sm mb-0.5">Think two moves ahead</h4><p class="text-xs text-slate-400">A move is good only if it helps the current piece and does not block the next two pieces.</p></div></div>
+        <div class="bg-white/5 rounded-xl p-4 border border-white/5 flex items-start gap-3"><div class="num-circle bg-red-500/20 text-red-400 border border-red-500/20">5</div><div><h4 class="font-bold text-white text-sm mb-0.5">Clear multiple lines safely</h4><p class="text-xs text-slate-400">Double or triple clears are great, but only when they leave your board open. Do not sacrifice all free space for one combo.</p></div></div>
+      </div>
+    </section>
+
+    <!-- Common Mistakes -->
+    <section id="mistakes" class="animate-pop" style="animation-delay:.3s">
+      <div class="mb-4 border-b border-white/10 pb-2">
+        <h2 class="text-base font-bold text-white">Common Mistakes to Avoid</h2>
+        <p class="text-xs text-slate-500 mt-1">Most losses happen because of small habits. Fix these to improve immediately.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="bg-white/5 rounded-2xl p-4 border border-rose-500/10"><h3 class="font-bold text-white text-sm mb-1 flex items-center gap-2"><span class="text-rose-400">✗</span>Filling the board evenly</h3><p class="text-xs text-slate-400 leading-relaxed">It may look clean, but spreading blocks everywhere makes it harder to place large pieces. Leave open zones instead.</p></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-rose-500/10"><h3 class="font-bold text-white text-sm mb-1 flex items-center gap-2"><span class="text-rose-400">✗</span>Ignoring awkward pieces</h3><p class="text-xs text-slate-400 leading-relaxed">If you leave the hardest shape until last, you may have no valid placement. Handle difficult blocks early.</p></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-rose-500/10"><h3 class="font-bold text-white text-sm mb-1 flex items-center gap-2"><span class="text-rose-400">✗</span>Only chasing high combos</h3><p class="text-xs text-slate-400 leading-relaxed">Combos are useful, but survival matters more. A safe single-line clear is often better than a risky combo setup.</p></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-rose-500/10"><h3 class="font-bold text-white text-sm mb-1 flex items-center gap-2"><span class="text-rose-400">✗</span>Creating tiny gaps</h3><p class="text-xs text-slate-400 leading-relaxed">Small trapped spaces limit future moves. Try to create clean rectangles instead of scattered empty cells.</p></div>
+      </div>
+    </section>
+
+    <!-- Quick Checklist -->
+    <section class="animate-pop" style="animation-delay:.35s">
+      <div class="mb-4 border-b border-white/10 pb-2">
+        <h2 class="text-base font-bold text-white">Quick Checklist Before Every Move</h2>
+        <p class="text-xs text-slate-500 mt-1">Use this checklist when you are unsure where to place a block.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><h3 class="font-bold text-white text-sm mb-1">Can this clear a line?</h3><p class="text-xs text-slate-400">If yes, check whether the clear opens more space or only creates a messy board.</p></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><h3 class="font-bold text-white text-sm mb-1">Will this block a large piece?</h3><p class="text-xs text-slate-400">Avoid moves that destroy your only 3×3 area or long straight lane.</p></div>
+        <div class="bg-white/5 rounded-2xl p-4 border border-white/5"><h3 class="font-bold text-white text-sm mb-1">Is there a safer corner?</h3><p class="text-xs text-slate-400">When no clear is available, corners and edges are usually safer than the center.</p></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="animate-pop" style="animation-delay:.4s">
+      <div class="mb-4 border-b border-white/10 pb-2">
+        <h2 class="text-base font-bold text-white">FAQ</h2>
+        <p class="text-xs text-slate-500 mt-1">Short answers for players who want to improve quickly.</p>
+      </div>
+      <div class="space-y-2">
+        <details class="bg-white/5 rounded-xl border border-white/5 group">
+          <summary class="flex items-center justify-between p-4 text-sm font-semibold text-white">What is the best first move in Block Blast?<svg class="w-4 h-4 text-slate-500 chevron transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+          <p class="px-4 pb-4 text-xs text-slate-400">There is no single best first move, but placing the largest piece near a corner or edge is usually safe because it keeps the center open.</p>
+        </details>
+        <details class="bg-white/5 rounded-xl border border-white/5 group">
+          <summary class="flex items-center justify-between p-4 text-sm font-semibold text-white">Should I always clear a line when possible?<svg class="w-4 h-4 text-slate-500 chevron transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+          <p class="px-4 pb-4 text-xs text-slate-400">Usually yes, but not always. If clearing one line creates many small holes, it may be better to prepare a cleaner clear on the next move.</p>
+        </details>
+        <details class="bg-white/5 rounded-xl border border-white/5 group">
+          <summary class="flex items-center justify-between p-4 text-sm font-semibold text-white">How do I avoid running out of space?<svg class="w-4 h-4 text-slate-500 chevron transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+          <p class="px-4 pb-4 text-xs text-slate-400">Keep large open areas, avoid isolated holes, and plan the order of all three pieces before placing the first one.</p>
+        </details>
+        <details class="bg-white/5 rounded-xl border border-white/5 group">
+          <summary class="flex items-center justify-between p-4 text-sm font-semibold text-white">Are combos more important than survival?<svg class="w-4 h-4 text-slate-500 chevron transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+          <p class="px-4 pb-4 text-xs text-slate-400">No. Combos increase score, but staying alive gives you more chances to score. Choose safe moves first.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="animate-pop" style="animation-delay:.45s">
+      <div class="bg-gradient-to-r from-red-900/30 to-rose-900/20 rounded-2xl p-6 border border-red-500/10 text-center">
+        <h2 class="text-lg font-bold text-white mb-2">Play smarter, not faster.</h2>
+        <p class="text-sm text-slate-400 mb-4">Take a few seconds to plan each move. Good spacing, clean lines, and flexible placement are the keys to better Block Blast scores.</p>
+        <a href="#tips" class="inline-block text-xs font-bold bg-red-700 hover:bg-red-600 text-white px-5 py-2.5 rounded-xl transition">Back to Tips</a>
+      </div>
+    </section>
+
+    <footer class="w-full mt-8 mb-4 text-center">
+      <p class="text-[11px] text-slate-500 font-mono">© Block Blast Solver. All rights reserved.</p>
+      <p class="text-[10px] text-slate-600 font-mono mt-1">Not affiliated with the official Block Blast game.</p>
+    </footer>
+  </main>
+</body>
+</html>
