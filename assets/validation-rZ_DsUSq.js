@@ -1,0 +1,1 @@
+const n=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;function r(t){return!t||!t.trim()?"Email không được để trống":n.test(t.trim())?null:"Email không hợp lệ"}function i(t){return t?t.length<6?"Mật khẩu tối thiểu 6 ký tự":null:"Mật khẩu không được để trống"}export{i as a,r as v};

@@ -1,0 +1,1 @@
+import{o,c as t,q as a,f as c}from"./index-DKxzuxRO.js";const d={__name:"LoadingSpinner",props:{size:{type:String,default:"md"}},setup(e){const s=e,r=c(()=>`${{sm:"w-4 h-4",md:"w-6 h-6",lg:"w-10 h-10"}[s.size]} border-2 border-cyber-border border-t-accent rounded-full animate-spin`);return(n,l)=>(o(),t("div",{class:a(r.value)},null,2))}};export{d as _};
