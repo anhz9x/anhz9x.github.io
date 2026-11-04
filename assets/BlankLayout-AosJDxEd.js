@@ -1,0 +1,1 @@
+import{_ as o,c as r,a as c,r as t,o as n}from"./index-CwIVTPAk.js";const s={},a={class:"min-h-screen bg-cyber-dark"};function _(i,d){const e=t("router-view");return n(),r("div",a,[c(e)])}const m=o(s,[["render",_]]);export{m as default};

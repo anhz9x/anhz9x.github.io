@@ -1,6 +1,7 @@
 {
   "name": "MyElcom",
   "short_name": "MyElcom",
+  "id": "https://anymos.site/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

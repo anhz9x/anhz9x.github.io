@@ -4,7 +4,101 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="55d743d6-64ac-4193-872d-c3417796633f" name="Changes" comment="1.08" />
+    <list default="true" id="55d743d6-64ac-4193-872d-c3417796633f" name="Changes" comment="1.09">
+      <change beforePath="$PROJECT_DIR$/200.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/404.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CNAME" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/OneSignalSDKWorker.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_payload.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppAvatar-CcmRJcPX.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppAvatar-CndPfytK.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppButton-BmlmZDx1.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppButton-CMJ1-spU.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppCard-BKYHq6om.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppCard-CbnKU1Xg.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppIcon-CYdM2F_M.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppIcon-DCgdwMR4.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppInput-BHUcrcW1.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/AppInput-DthCsJdE.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Attendance--Gz0_Ums.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Attendance-Badbi9HP.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/BlankLayout-CjkHE3R3.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/BlankLayout-V2dmqyYe.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-BL_X1OJJ.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-BtsoObbl.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-DWOzP82S.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-DfJRxCRU.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ChangePassword-C567eZrZ.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ChangePassword-DD7Ow16Q.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ConfirmDialog-B3qiObEl.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ConfirmDialog-BQ2BKr8N.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ConfirmDialog-s4WFY1pY.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Contacts-DfmyQsEi.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Contacts-IJSmJu7Y.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/CreateLeave-B4t1q6Xf.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/CreateLeave-BCZu09Un.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/EmptyState-C-0IPPQc.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/EmptyState-CAfrSF7m.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/FormField-D5EiAXFa.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/FormField-DuAvoS2H.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Home-BlveaUCq.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Home-CU_S3w4b.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/LoadingSpinner-7WCHUCnI.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/LoadingSpinner-CItjGeel.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Lunch-CeeDV5-d.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Lunch-ow3grcTK.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-C9dXRZtb.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-DQuMflYV.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-Qhk7mV-M.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-pSPvgi2r.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MyLeaves-BsF76hLk.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MyLeaves-X83J1rkE.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/MyStaff-Db911Koq.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/NotFound-C6LFTvnS.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/NotFound-CIjyPIfj.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Notifications-DBqC6Bge.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Notifications-DyoxZ_1e.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/PageHeader-CN7Z9gLa.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/PageHeader-DKPddU_e.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/PendingApprovals-BtjMvELG.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/PendingApprovals-ByrJpoEC.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Profile-DhZQ4lPW.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/Profile-jJ7nfYEU.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ScanQr-CN3fVEuL.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/ScanQr-DebC9Wgf.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/SignIn-D-5i9xYG.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/SignIn-DgX9aOP4.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/StatusBadge-Clr4XOtN.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/StatusBadge-Cwzy0zH1.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/browser-BXdiCFWD.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/styles.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/date-BRGvXcIG.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/index-BPjqxwNB.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/index-CKOG9w64.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/index-DKxzuxRO.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/index-DNMfkJZs.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/index-S8vgl5Ss.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/tailwind-cdn.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/tailwind.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/leaveService-4MhdF6u5.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/leaveService-Chgu2WT2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/logo-Ft4BtHHg.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lunchService-D3I8KMdv.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lunchService-Dulnhkwp.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/manageService-CX7_ooBL.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/useAsync-CWAmWj-R.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/useAsync-DaO7P8YU.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/usePageHeader-DqNUdfpM.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/usePaginatedList-D9eILi_9.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/usePaginatedList-n5LR6wMe.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/useToast-D6mBUf_Q.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/useToast-DNUDh1Mi.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/validation-rZ_DsUSq.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sitemap.xml" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,9 +111,6 @@
     <persistenceIdMap>
       <entry key="_D:/Project/anhz9x.github.io" value="2nY20hmAjsApy9qOr7lWDVtPsNn" />
     </persistenceIdMap>
-  </component>
-  <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="62" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -55,23 +146,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.28188316893305" />
-      <entry key="MS500" value="3.4774959789150746" />
-      <entry key="S2" value="3.952971250283467" />
-      <entry key="S5" value="4.841815831497664" />
-      <entry key="S10" value="5.939280992821281" />
-      <entry key="S30" value="13.556258155699426" />
-      <entry key="S60" value="28.730988820183477" />
-      <entry key="M2" value="46.592599831832715" />
-      <entry key="M5" value="64.41146084446075" />
-      <entry key="M10" value="72.39880604317698" />
-      <entry key="M15" value="75.39182698762637" />
-      <entry key="M30" value="78.58353654164385" />
-      <entry key="H1" value="80.26185011861172" />
-      <entry key="H2" value="81.12319846609472" />
-      <entry key="H4" value="81.55963541620069" />
-      <entry key="D1" value="81.92633035773032" />
-      <entry key="W1" value="81.98946898050674" />
+      <entry key="MS100" value="3.14388114826116" />
+      <entry key="MS500" value="4.434378024449346" />
+      <entry key="S2" value="4.940660500930935" />
+      <entry key="S5" value="5.835778634693864" />
+      <entry key="S10" value="6.935577031979655" />
+      <entry key="S30" value="14.55343950413477" />
+      <entry key="S60" value="29.728001754887547" />
+      <entry key="M2" value="47.59017773010037" />
+      <entry key="M5" value="65.41012145971226" />
+      <entry key="M10" value="73.39805330166593" />
+      <entry key="M15" value="76.39130441311434" />
+      <entry key="M30" value="79.58326419233184" />
+      <entry key="H1" value="81.26171103554444" />
+      <entry key="H2" value="82.1231281782298" />
+      <entry key="H4" value="82.55960008318876" />
+      <entry key="D1" value="82.92632444241752" />
+      <entry key="W1" value="82.98946813481078" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -93,23 +184,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.203047906107606" />
-      <entry key="MS500" value="3.4533473081317045" />
-      <entry key="S2" value="3.946051801025673" />
-      <entry key="S5" value="4.838210439013956" />
-      <entry key="S10" value="5.936873850849228" />
-      <entry key="S30" value="13.553090979544" />
-      <entry key="S60" value="28.72717576441824" />
-      <entry key="M2" value="46.58944296479105" />
-      <entry key="M5" value="64.40971736131716" />
-      <entry key="M10" value="72.39782984420965" />
-      <entry key="M15" value="75.39115049039306" />
-      <entry key="M30" value="78.58318471603583" />
-      <entry key="H1" value="80.26167066251305" />
-      <entry key="H2" value="81.12310783235463" />
-      <entry key="H4" value="81.55958987034064" />
-      <entry key="D1" value="81.92632273472744" />
-      <entry key="W1" value="81.9894678907191" />
+      <entry key="MS100" value="3.009336374610402" />
+      <entry key="MS500" value="4.398129637826302" />
+      <entry key="S2" value="4.9306482981535735" />
+      <entry key="S5" value="5.830930850812142" />
+      <entry key="S10" value="6.9325477532731234" />
+      <entry key="S30" value="14.55006506397136" />
+      <entry key="S60" value="29.724085128880855" />
+      <entry key="M2" value="47.586969042480156" />
+      <entry key="M5" value="65.40835721862379" />
+      <entry key="M10" value="73.39706671569463" />
+      <entry key="M15" value="76.39062098912235" />
+      <entry key="M30" value="79.58290890221325" />
+      <entry key="H1" value="81.2615298468903" />
+      <entry key="H2" value="82.12303667813465" />
+      <entry key="H4" value="82.55955410413155" />
+      <entry key="D1" value="82.92631674721235" />
+      <entry key="W1" value="82.98946703470845" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:/Xampp/php81/php.exe" />
@@ -121,32 +212,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Project/anhz9x.github.io&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Project/anhz9x.github.io",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\Project\anhz9x.github.io" />
@@ -275,6 +367,7 @@
       <workItem from="1779242923586" duration="621000" />
       <workItem from="1785813503732" duration="356000" />
       <workItem from="1793768868587" duration="749000" />
+      <workItem from="1793779412181" duration="329000" />
     </task>
     <task id="LOCAL-00001" summary="Init">
       <option name="closed" value="true" />
@@ -420,7 +513,23 @@
       <option name="project" value="LOCAL" />
       <updated>1793768944968</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="1.09">
+      <option name="closed" value="true" />
+      <created>1793779427542</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1793779427542</updated>
+    </task>
+    <task id="LOCAL-00020" summary="1.09">
+      <option name="closed" value="true" />
+      <created>1793779466470</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1793779466470</updated>
+    </task>
+    <option name="localTasksCounter" value="21" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -537,6 +646,11 @@
             </State>
           </value>
         </entry>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
       </map>
     </option>
   </component>
@@ -547,6 +661,7 @@
     <MESSAGE value="Taxis" />
     <MESSAGE value="Block" />
     <MESSAGE value="1.08" />
-    <option name="LAST_COMMIT_MESSAGE" value="1.08" />
+    <MESSAGE value="1.09" />
+    <option name="LAST_COMMIT_MESSAGE" value="1.09" />
   </component>
 </project>

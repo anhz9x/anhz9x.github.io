@@ -1,1 +1,0 @@
-import{o as a,c as o,J as c,q as l}from"./index-DKxzuxRO.js";const n={__name:"AppCard",props:{clickable:{type:Boolean,default:!1}},setup(e){return(r,s)=>(a(),o("div",{class:l(["bg-cyber-panel border border-cyber-border rounded-2xl p-4 transition",e.clickable?"cursor-pointer hover:border-accent-ring active:scale-[0.98]":""])},[c(r.$slots,"default")],2))}};export{n as _};

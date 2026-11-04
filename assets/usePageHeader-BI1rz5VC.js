@@ -1,0 +1,1 @@
+import{N as i}from"./index-CwIVTPAk.js";const e=i({title:"",subtitle:"",back:!1});function l({title:t="",subtitle:a="",back:s=!0}={}){e.title=t,e.subtitle=a,e.back=s}function c(){e.title="",e.subtitle="",e.back=!1}export{e as h,c as r,l as s};

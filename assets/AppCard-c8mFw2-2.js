@@ -1,0 +1,1 @@
+import{o as r,c as o,J as s,p as l}from"./index-CwIVTPAk.js";const n={__name:"AppCard",props:{clickable:{type:Boolean,default:!1}},setup(e){return(a,t)=>(r(),o("div",{class:l(["ios-glass rounded-[22px] p-4 transition-all duration-200",e.clickable?"cursor-pointer active:scale-[0.97] hover:border-accent-ring":""])},[s(a.$slots,"default")],2))}};export{n as _};
