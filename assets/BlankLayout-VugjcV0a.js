@@ -1,0 +1,1 @@
+import{_ as o,c as t,a as n,r as a,o as r}from"./index-CDlKtS-3.js";const s={},c={class:"min-h-screen bg-cyber-dark",style:{"padding-top":"env(safe-area-inset-top)","padding-bottom":"env(safe-area-inset-bottom)"}};function _(i,d){const e=a("router-view");return r(),t("div",c,[n(e)])}const m=o(s,[["render",_]]);export{m as default};

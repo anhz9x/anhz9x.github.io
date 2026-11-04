@@ -1,0 +1,1 @@
+import{i as l}from"./index-CGdLtdSE.js";function i(u,{immediate:s=!1,initial:o=null}={}){const r=l(o),n=l(!1),e=l(null);async function t(...c){n.value=!0,e.value=null;try{const a=await u(...c);return r.value=a,a}catch(a){throw e.value=a,a}finally{n.value=!1}}return s&&t(),{data:r,loading:n,error:e,run:t}}export{i as u};
