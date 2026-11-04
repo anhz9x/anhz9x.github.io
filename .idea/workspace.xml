@@ -4,100 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="55d743d6-64ac-4193-872d-c3417796633f" name="Changes" comment="1.09">
-      <change beforePath="$PROJECT_DIR$/200.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/404.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CNAME" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/OneSignalSDKWorker.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/_payload.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppAvatar-CcmRJcPX.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppAvatar-CndPfytK.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppButton-BmlmZDx1.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppButton-CMJ1-spU.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppCard-BKYHq6om.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppCard-CbnKU1Xg.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppIcon-CYdM2F_M.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppIcon-DCgdwMR4.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppInput-BHUcrcW1.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/AppInput-DthCsJdE.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Attendance--Gz0_Ums.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Attendance-Badbi9HP.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/BlankLayout-CjkHE3R3.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/BlankLayout-V2dmqyYe.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-BL_X1OJJ.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-BtsoObbl.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-DWOzP82S.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/BottomSheet-DfJRxCRU.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ChangePassword-C567eZrZ.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ChangePassword-DD7Ow16Q.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ConfirmDialog-B3qiObEl.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ConfirmDialog-BQ2BKr8N.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ConfirmDialog-s4WFY1pY.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Contacts-DfmyQsEi.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Contacts-IJSmJu7Y.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/CreateLeave-B4t1q6Xf.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/CreateLeave-BCZu09Un.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/EmptyState-C-0IPPQc.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/EmptyState-CAfrSF7m.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/FormField-D5EiAXFa.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/FormField-DuAvoS2H.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Home-BlveaUCq.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Home-CU_S3w4b.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/LoadingSpinner-7WCHUCnI.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/LoadingSpinner-CItjGeel.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Lunch-CeeDV5-d.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Lunch-ow3grcTK.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-C9dXRZtb.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-DQuMflYV.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-Qhk7mV-M.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MobileLayout-pSPvgi2r.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MyLeaves-BsF76hLk.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MyLeaves-X83J1rkE.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/MyStaff-Db911Koq.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/NotFound-C6LFTvnS.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/NotFound-CIjyPIfj.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Notifications-DBqC6Bge.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Notifications-DyoxZ_1e.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/PageHeader-CN7Z9gLa.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/PageHeader-DKPddU_e.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/PendingApprovals-BtjMvELG.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/PendingApprovals-ByrJpoEC.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Profile-DhZQ4lPW.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/Profile-jJ7nfYEU.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ScanQr-CN3fVEuL.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/ScanQr-DebC9Wgf.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/SignIn-D-5i9xYG.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/SignIn-DgX9aOP4.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/StatusBadge-Clr4XOtN.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/StatusBadge-Cwzy0zH1.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/browser-BXdiCFWD.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/css/styles.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/date-BRGvXcIG.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/index-BPjqxwNB.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/index-CKOG9w64.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/index-DKxzuxRO.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/index-DNMfkJZs.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/index-S8vgl5Ss.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/js/tailwind-cdn.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/js/tailwind.config.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/leaveService-4MhdF6u5.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/leaveService-Chgu2WT2.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/logo-Ft4BtHHg.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/lunchService-D3I8KMdv.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/lunchService-Dulnhkwp.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/manageService-CX7_ooBL.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/useAsync-CWAmWj-R.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/useAsync-DaO7P8YU.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/usePageHeader-DqNUdfpM.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/usePaginatedList-D9eILi_9.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/usePaginatedList-n5LR6wMe.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/useToast-D6mBUf_Q.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/useToast-DNUDh1Mi.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/validation-rZ_DsUSq.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/logo.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/sitemap.xml" beforeDir="false" />
+    <list default="true" id="55d743d6-64ac-4193-872d-c3417796633f" name="Changes" comment="2.0">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -146,23 +54,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.14388114826116" />
-      <entry key="MS500" value="4.434378024449346" />
-      <entry key="S2" value="4.940660500930935" />
-      <entry key="S5" value="5.835778634693864" />
-      <entry key="S10" value="6.935577031979655" />
-      <entry key="S30" value="14.55343950413477" />
-      <entry key="S60" value="29.728001754887547" />
-      <entry key="M2" value="47.59017773010037" />
-      <entry key="M5" value="65.41012145971226" />
-      <entry key="M10" value="73.39805330166593" />
-      <entry key="M15" value="76.39130441311434" />
-      <entry key="M30" value="79.58326419233184" />
-      <entry key="H1" value="81.26171103554444" />
-      <entry key="H2" value="82.1231281782298" />
-      <entry key="H4" value="82.55960008318876" />
-      <entry key="D1" value="82.92632444241752" />
-      <entry key="W1" value="82.98946813481078" />
+      <entry key="MS100" value="1.264254510140345" />
+      <entry key="MS500" value="1.7663099801038915" />
+      <entry key="S2" value="1.9356234978314002" />
+      <entry key="S5" value="1.9737342546518066" />
+      <entry key="S10" value="1.9867797398543998" />
+      <entry key="S30" value="1.9998004051123974" />
+      <entry key="S60" value="2.504407190528807" />
+      <entry key="M2" value="8.211540821395051" />
+      <entry key="M5" value="30.96957406315451" />
+      <entry key="M10" value="50.846614787071644" />
+      <entry key="M15" value="60.22963807676595" />
+      <entry key="M30" value="71.481937459958" />
+      <entry key="H1" value="77.92959231027915" />
+      <entry key="H2" value="81.3830975528634" />
+      <entry key="H4" value="83.1706194652215" />
+      <entry key="D1" value="84.69215244898186" />
+      <entry key="W1" value="84.95594893333089" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -184,23 +92,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.009336374610402" />
-      <entry key="MS500" value="4.398129637826302" />
-      <entry key="S2" value="4.9306482981535735" />
-      <entry key="S5" value="5.830930850812142" />
-      <entry key="S10" value="6.9325477532731234" />
-      <entry key="S30" value="14.55006506397136" />
-      <entry key="S60" value="29.724085128880855" />
-      <entry key="M2" value="47.586969042480156" />
-      <entry key="M5" value="65.40835721862379" />
-      <entry key="M10" value="73.39706671569463" />
-      <entry key="M15" value="76.39062098912235" />
-      <entry key="M30" value="79.58290890221325" />
-      <entry key="H1" value="81.2615298468903" />
-      <entry key="H2" value="82.12303667813465" />
-      <entry key="H4" value="82.55955410413155" />
-      <entry key="D1" value="82.92631674721235" />
-      <entry key="W1" value="82.98946703470845" />
+      <entry key="MS100" value="1.2145171507520625" />
+      <entry key="MS500" value="1.7527334211579721" />
+      <entry key="S2" value="1.931926308805192" />
+      <entry key="S5" value="1.972228116574929" />
+      <entry key="S10" value="1.9860220054741633" />
+      <entry key="S30" value="1.9995457987152574" />
+      <entry key="S60" value="2.504213498688315" />
+      <entry key="M2" value="8.211058438516313" />
+      <entry key="M5" value="30.968767274043607" />
+      <entry key="M10" value="50.845945501923126" />
+      <entry key="M15" value="60.229108661016895" />
+      <entry key="M30" value="71.48162302994137" />
+      <entry key="H1" value="77.92942089261645" />
+      <entry key="H2" value="81.38300804667425" />
+      <entry key="H4" value="83.17057373022452" />
+      <entry key="D1" value="84.69214468725887" />
+      <entry key="W1" value="84.95594782106606" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:/Xampp/php81/php.exe" />
@@ -367,7 +275,7 @@
       <workItem from="1779242923586" duration="621000" />
       <workItem from="1785813503732" duration="356000" />
       <workItem from="1793768868587" duration="749000" />
-      <workItem from="1793779412181" duration="329000" />
+      <workItem from="1793779412181" duration="1794000" />
     </task>
     <task id="LOCAL-00001" summary="Init">
       <option name="closed" value="true" />
@@ -529,7 +437,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793779466470</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="2.0">
+      <option name="closed" value="true" />
+      <created>1793779780329</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1793779780329</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -662,6 +578,7 @@
     <MESSAGE value="Block" />
     <MESSAGE value="1.08" />
     <MESSAGE value="1.09" />
-    <option name="LAST_COMMIT_MESSAGE" value="1.09" />
+    <MESSAGE value="2.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="2.0" />
   </component>
 </project>
