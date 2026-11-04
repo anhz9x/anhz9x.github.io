@@ -1,14 +1,14 @@
 {
   "name": "My Elcom",
   "short_name": "My Elcom",
-  "id": "/",
-  "start_url": "/home",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "display_override": ["standalone", "fullscreen"],
   "orientation": "portrait",
   "background_color": "#0a0a0f",
   "theme_color": "#0a0a0f",
+  "lang": "vi",
   "icons": [
     {
       "src": "/logo.png",
@@ -21,12 +21,6 @@
       "sizes": "225x225",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "/logo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ]
 }
