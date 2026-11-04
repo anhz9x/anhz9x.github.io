@@ -1,0 +1,1 @@
+import{_ as s,c,b as t,o as n}from"./index-CKOG9w64.js";const o={},r={class:"min-h-screen bg-cyber-dark flex flex-col items-center justify-center"};function a(l,e){return n(),c("div",r,[...e[0]||(e[0]=[t("h1",{class:"text-5xl font-bold text-accent"},"404",-1),t("p",{class:"text-text-secondary mt-2"},"Không tìm thấy trang.",-1)])])}const f=s(o,[["render",a]]);export{f as default};
