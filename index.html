@@ -7,8 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="My Elcom" />
-    <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#f2f2f7" />
     <meta name="format-detection" content="telephone=no" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/logo.svg" />
@@ -21,19 +20,22 @@
         try {
           var raw = localStorage.getItem('myelcom_theme')
           var t = raw ? JSON.parse(raw) : 'light'
+          var color = t === 'dark' ? '#020617' : '#f2f2f7'
           if (t === 'dark') {
             document.documentElement.removeAttribute('data-theme')
           } else {
             document.documentElement.setAttribute('data-theme', 'light')
           }
+          var meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', color)
         } catch (e) { /* noop */ }
       })()
     </script>
-    <script type="module" crossorigin src="/assets/index-CDlKtS-3.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DNbLLyFx.css">
+    <script type="module" crossorigin src="/assets/index-DwPU3YE9.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BCffxTAp.css">
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app"></div>
 
     <!-- OneSignal Web Push SDK v16 — eager init theo hướng dẫn Dashboard -->
     <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
